@@ -1,0 +1,271 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #7f6453;
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+.nav-links li { margin-left: 20px; }
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+.nav-links a:hover { color: #ae8d80; }
+
+/* Profile Card */
+.profile-card {
+  background: #fff;
+  max-width: 520px;
+  margin: 80px auto;
+  padding: 40px 30px 36px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  border-top: 6px solid #7f6453;
+  position: relative;
+}
+
+/* Let the profile image visually overlap card top */
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #7f6453;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+  margin: -90px auto 10px; /* move image up so it overlaps card */
+  display: block;
+  background: #eee;
+}
+
+/* Name & description */
+.profile-card h2 {
+  margin: 6px 0 10px;
+  font-size: 22px;
+  color: #7f6453;
+}
+.profile-card p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 18px;
+  line-height: 1.6;
+  padding: 0 6px;
+}
+
+/* Button group inside the same card under the image */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Unified button style */
+.btn {
+  display: inline-block;
+  padding: 9px 14px;
+  background: #7f6453;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 6px 12px rgba(127,100,83,0.12);
+}
+.btn:hover {
+  background: #5d4e40;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.16);
+}
+
+/* Small screens: tombol penuh lebar */
+@media (max-width:480px){
+  .profile-card { margin: 60px 16px; padding: 28px 18px; }
+  .btn-group { gap: 8px; }
+  .btn { flex: 1 1 100%; text-align:center; padding: 10px 12px; }
+}
+
+/* Animasi fade-in */
+.fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: fadeInUp 0.85s forwards;
+}
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer */
+footer {
+  background: #262427;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  margin-top: 40px;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+
+
+/* About */
+.about-card {
+  background: #fff;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-left: 8px solid #7f6453;
+}
+
+.about-card h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #7f6453;
+  text-align: center;
+}
+
+.about-card p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* contact */
+.contact-card {
+  background: #fff;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-left: 8px solid #7f6453;
+}
+
+.contact-card h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #7f6453;
+  text-align: center;
+}
+
+.contact-card p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* button warna ig*/
+.btn.instagram {
+  background: linear-gradient(45deg, #fd1d1d, #e1306c, #c13584, #833ab4);
+}
+.btn.instagram:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* WhatsApp */
+.btn.whatsapp {
+  background: #25D366;
+}
+.btn.whatsapp:hover {
+  background: #1ebe5b;
+  transform: scale(1.05);
+}
+
+/* GitHub */
+.btn.github {
+  background: #181717; 
+  color: #ffffff;      
+}
+.btn.github:hover {
+  background: #333333; 
+  transform: scale(1.05);
+}
+
+
+/* sekolah */
+.sekolah-card {
+  background: #fff;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-left: 8px solid #7f6453;
+}
+.sekolah-card h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #7f6453;
+  text-align: center;
+}
+.sekolah-card p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  text-align: justify;
+}
+/* hobi */
+.hobi-card {
+  background: #fff;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-left: 8px solid #7f6453;
+}
+.hobi-card h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #7f6453;
+  text-align: center;
+}
+.hobi-card p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.8;
+  text-align: justify;
+}
